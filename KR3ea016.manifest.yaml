@@ -1,0 +1,505 @@
+canonical_identifier: bkk:krp/KR3ea016/v1
+canonical_location: https://kanripo.org/bkk/KR3ea016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 素問六氣玄珠密語
+  identifiers:
+    krp: KR3ea016
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04410
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea016.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea016_000.yaml, hash: 'sha256:cf2aa2a307906c91b838b9f1d4ccaa378838fa732fce30274821ad3f430cd535'}
+  - {seq: 1, filename: KR3ea016_001.yaml, hash: 'sha256:a8e1c03715c19b79650960cc0ebb87d1391ef9d201f04d35dc37389c2902b6dd'}
+  - {seq: 2, filename: KR3ea016_002.yaml, hash: 'sha256:50cc070efe6f4ffcb1cac199e156c3aba0add134bec73500afafa99fcb8864e5'}
+  - {seq: 3, filename: KR3ea016_003.yaml, hash: 'sha256:05a004b935e8ea4532763fbac81d8a79bb5b8d3913ab06b15524d7baaf460059'}
+  - {seq: 4, filename: KR3ea016_004.yaml, hash: 'sha256:a66d694a9654e9f5dc7aefc7d450dd7f0a9f9ade731f8432e5d64bdbd88dc50f'}
+  - {seq: 5, filename: KR3ea016_005.yaml, hash: 'sha256:e223a16ff61944a8fddabc4a813b9f9c22133e7257498409f49406515192fdaf'}
+  - {seq: 6, filename: KR3ea016_006.yaml, hash: 'sha256:baae4f735965141f3374a3d753d150afc4e1767c43c2f5c4c18129a844fee8f6'}
+  - {seq: 7, filename: KR3ea016_007.yaml, hash: 'sha256:4ff453baff0cb5b4a76af43acc2add5496239a28b7468b133ea663d3cec6ce82'}
+  - {seq: 8, filename: KR3ea016_008.yaml, hash: 'sha256:7911388594b3b8df3b822b320974076f8a28f8e6cc8be2e446ea1c5a6109c077'}
+  - {seq: 9, filename: KR3ea016_009.yaml, hash: 'sha256:a0e4dcf414f75105ad658fb5a77ba12dc2e3dd2c727bfd9978bfb10ce32e357e'}
+  - {seq: 10, filename: KR3ea016_010.yaml, hash: 'sha256:70cedd5022bf4c119135e2aa48c2f2dd212406d1ba14ebeb2273befa3e118958'}
+  - {seq: 11, filename: KR3ea016_011.yaml, hash: 'sha256:fecd4ab42861962d54950596a7f9e2ac931fb2b5cf72e7b1aabbe0d5f696a9f4'}
+  - {seq: 12, filename: KR3ea016_012.yaml, hash: 'sha256:79cebd6356b4aeaaa80f63640570f96e2510a8383bba2e1776f6861bfe9d35fd'}
+  - {seq: 13, filename: KR3ea016_013.yaml, hash: 'sha256:e3b562e0c517b47969217c288e4851bbecff467cfca002f5ec34f188f85569b4'}
+  - {seq: 14, filename: KR3ea016_014.yaml, hash: 'sha256:2d95c630fddd9f98155215a5741740afc32a8244788d1686d754cbfb3ca08994'}
+  - {seq: 15, filename: KR3ea016_015.yaml, hash: 'sha256:1e2c4c17943c304a4a6112d81aa069de4128830a3b643e18d6fa636bd9ed47c9'}
+  - {seq: 16, filename: KR3ea016_016.yaml, hash: 'sha256:f2672e73b50200d96302a499a07068f5a6666074fe2d7be6437cf1b466add72e'}
+  - {seq: 17, filename: KR3ea016_017.yaml, hash: 'sha256:8b6a9bf1d6a5ecf6f86e8aafa72f825dc10fb74837bf53e9ea7f00aee8e19cd6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea016_000.markers.yaml, hash: 'sha256:2b8c76d4acc52191f3e9fcc0089dc84bea0730d92036a9aae40d440efe56a78f'}
+  - {seq: 1, role: markers, filename: assets/KR3ea016_001.markers.yaml, hash: 'sha256:4e6fd7015bf1c95a59b04ae6e9ac8a64566227569f7bce6a6f303c4b024331ad'}
+  - {seq: 2, role: markers, filename: assets/KR3ea016_002.markers.yaml, hash: 'sha256:8dcefc1053ad21d2dea1989bd5406b07335b9a16ad63f5048170adf405fd49b1'}
+  - {seq: 3, role: markers, filename: assets/KR3ea016_003.markers.yaml, hash: 'sha256:1932d52323a943588150c85a66540facabd635f802465cabfd93178b8af7b988'}
+  - {seq: 4, role: markers, filename: assets/KR3ea016_004.markers.yaml, hash: 'sha256:d4236722596902bdc9197e2735ebb49e4a3128f96ef2d0582b002de3ab520c19'}
+  - {seq: 5, role: markers, filename: assets/KR3ea016_005.markers.yaml, hash: 'sha256:a6f098a677545199023c4a3cbcc503f2eaf6e3cae42a49cf0aff6c12cc667243'}
+  - {seq: 6, role: markers, filename: assets/KR3ea016_006.markers.yaml, hash: 'sha256:512f60d24e5dca41e3da2806a3945a012d7f57b0917e4593e042d72b0a7566e2'}
+  - {seq: 7, role: markers, filename: assets/KR3ea016_007.markers.yaml, hash: 'sha256:c305763275ea80a8e7ab481ee63f6e4b177bc7ae090b987736737d358190e3af'}
+  - {seq: 10, role: markers, filename: assets/KR3ea016_010.markers.yaml, hash: 'sha256:9c0632e09d5131595c314ff6c200ad2e48f0c83ee48e538dc3563ab41d3f3753'}
+  - {seq: 15, role: markers, filename: assets/KR3ea016_015.markers.yaml, hash: 'sha256:7c60bf4fb39b2a65e29fffbb1b0462d252cb4c05c99237fe84d9658f36184811'}
+  - {seq: 16, role: markers, filename: assets/KR3ea016_016.markers.yaml, hash: 'sha256:9663d2dc89d1e933a73aba79de11a3d8b78334eaea9107b324b64c6e47f85097'}
+  - {seq: 17, role: markers, filename: assets/KR3ea016_017.markers.yaml, hash: 'sha256:a1da3b3d6cae8d8143f65a0f443e7f252a96663b70141bbc24db8eae52e480a6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea016_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 458
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea016_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 2710
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea016_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 1318
+  label: 五運元通紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea016_jc_001-d3d3
+    span:
+    - body
+    - 1318
+    - 2710
+  label: 迎隨補瀉紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea016_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 4328
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ea016_jc_002-d4d2
+    span:
+    - body
+    - 3
+    - 4328
+  label: 運符天地紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea016_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 5147
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea016_jc_003-d5d2
+    span:
+    - body
+    - 3
+    - 2138
+  label: 天元定化紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea016_jc_003-d5d3
+    span:
+    - body
+    - 2138
+    - 5147
+  label: 觀象應天紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea016_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 5699
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ea016_jc_004-d6d2
+    span:
+    - body
+    - 3
+    - 5699
+  label: 天運加臨紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ea016_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 2557
+  label: 卷之五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ea016_jc_005-d7d2
+    span:
+    - body
+    - 3
+    - 2557
+  label: 占候氣運紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ea016_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 3660
+  label: 卷之六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ea016_jc_006-d8d2
+    span:
+    - body
+    - 3
+    - 756
+  label: 天罰有餘紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ea016_jc_006-d8d3
+    span:
+    - body
+    - 756
+    - 3660
+  label: 陰虧平正紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea016_jc_007-d9.h1s1
+    span:
+    - body
+    - 0
+    - 4959
+  label: 卷之七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ea016_jc_007-d9d2
+    span:
+    - body
+    - 3
+    - 1193
+  label: 運臨超接紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea016_jc_007-d9d3
+    span:
+    - body
+    - 1193
+    - 4001
+  label: 運通災化紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea016_jc_007-d9d4
+    span:
+    - body
+    - 4001
+    - 4959
+  label: 災祥應綸紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea016_jc_008-d10.h1s1
+    span:
+    - body
+    - 0
+    - 6957
+  label: 卷之八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ea016_jc_008-d10d2
+    span:
+    - body
+    - 3
+    - 1355
+  label: 南正順司紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea016_jc_008-d10d3
+    span:
+    - body
+    - 1355
+    - 6957
+  label: 北正右遷紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea016_jc_009-d11.h1s1
+    span:
+    - body
+    - 0
+    - 2811
+  label: 卷之九
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ea016_jc_009-d11d2
+    span:
+    - body
+    - 3
+    - 2811
+  label: 司天配輪紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea016_jc_010-d12.h1s1
+    span:
+    - body
+    - 0
+    - 3940
+  label: 卷之十
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ea016_jc_010-d12d2
+    span:
+    - body
+    - 3
+    - 1944
+  label: 正化令專紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea016_jc_010-d12d3
+    span:
+    - body
+    - 1944
+    - 3940
+  label: 對司易正紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ea016_jc_011-d13.h1s1
+    span:
+    - body
+    - 0
+    - 1720
+  label: 卷之十一
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ea016_jc_011-d13d2
+    span:
+    - body
+    - 4
+    - 1720
+  label: 司天間化紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea016_jc_012-d14.h1s1
+    span:
+    - body
+    - 0
+    - 3439
+  label: 卷之十二
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ea016_jc_012-d14d2
+    span:
+    - body
+    - 4
+    - 3439
+  label: 三元配輪紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea016_jc_013-d15.h1s1
+    span:
+    - body
+    - 0
+    - 4868
+  label: 卷之十三
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3ea016_jc_013-d15d2
+    span:
+    - body
+    - 4
+    - 3387
+  label: 地應三元紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea016_jc_013-d15d3
+    span:
+    - body
+    - 3387
+    - 4868
+  label: 地合運勝紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea016_jc_014-d16.h1s1
+    span:
+    - body
+    - 0
+    - 2924
+  label: 卷之十四
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3ea016_jc_014-d16d2
+    span:
+    - body
+    - 4
+    - 885
+  label: 勝符會對紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea016_jc_014-d16d3
+    span:
+    - body
+    - 885
+    - 2924
+  label: 災郁逆順紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea016_jc_015-d17.h1s1
+    span:
+    - body
+    - 0
+    - 2745
+  label: 卷之十五
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3ea016_jc_015-d17d2
+    span:
+    - body
+    - 4
+    - 2745
+  label: 地土間物紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ea016_jc_016-d18.h1s1
+    span:
+    - body
+    - 0
+    - 9133
+  label: 卷之十六
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3ea016_jc_016-d18d2
+    span:
+    - body
+    - 4
+    - 7817
+  label: 五行類應紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ea016_jc_016-d18d3
+    span:
+    - body
+    - 7817
+    - 9133
+  label: 生稟化源紀篇
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ea016_jc_017-d19.h1s1
+    span:
+    - body
+    - 0
+    - 10926
+  label: 卷之十七
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3ea016_jc_017-d19d2
+    span:
+    - body
+    - 4
+    - 10926
+  label: 六元還周紀篇
+  type: section
+  level: 2
+hash: sha256:aca0395063b3e3c6f61565abd4837f7519d61e9ac75c4ebbef5e38746e26f3f9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
