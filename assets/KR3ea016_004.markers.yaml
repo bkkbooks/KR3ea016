@@ -26,7 +26,6 @@ markers:
   - {type: xml-element, offset: 685, content: '', id: KR3ea016_jc_004-d6.d2p14_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p14}}
   - {type: xml-element, offset: 685, content: '', id: KR3ea016_jc_004-d6.d2p16, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p16}}
   - {type: 'tls:seg', offset: 685, content: '', id: KR3ea016_jc_004-d6.d2.p16s1}
-  - {type: substitution, offset: 751, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
   - {type: xml-element, offset: 791, content: '', id: KR3ea016_jc_004-d6.d2p16_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p16}}
   - {type: xml-element, offset: 791, content: '', id: KR3ea016_jc_004-d6.d2p18, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p18}}
   - {type: 'tls:seg', offset: 791, content: '', id: KR3ea016_jc_004-d6.d2.p18s1}
@@ -60,21 +59,18 @@ markers:
   - {type: xml-element, offset: 1733, content: '', id: KR3ea016_jc_004-d6.d2p36_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p36}}
   - {type: xml-element, offset: 1733, content: '', id: KR3ea016_jc_004-d6.d2p38, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p38}}
   - {type: 'tls:seg', offset: 1733, content: '', id: KR3ea016_jc_004-d6.d2.p38s1}
-  - {type: substitution, offset: 1800, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
   - {type: xml-element, offset: 1832, content: '', id: KR3ea016_jc_004-d6.d2p38_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p38}}
   - {type: xml-element, offset: 1832, content: '', id: KR3ea016_jc_004-d6.d2p40, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p40}}
   - {type: 'tls:seg', offset: 1832, content: '', id: KR3ea016_jc_004-d6.d2.p40s1}
   - {type: xml-element, offset: 1931, content: '', id: KR3ea016_jc_004-d6.d2p40_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p40}}
   - {type: xml-element, offset: 1931, content: '', id: KR3ea016_jc_004-d6.d2p42, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p42}}
   - {type: 'tls:seg', offset: 1931, content: '', id: KR3ea016_jc_004-d6.d2.p42s1}
-  - {type: substitution, offset: 2007, original: 欠, replacement: 缺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4372}}
   - {type: xml-element, offset: 2052, content: '', id: KR3ea016_jc_004-d6.d2p42_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p42}}
   - {type: xml-element, offset: 2052, content: '', id: KR3ea016_jc_004-d6.d2p44, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p44}}
   - {type: 'tls:seg', offset: 2052, content: '', id: KR3ea016_jc_004-d6.d2.p44s1}
   - {type: xml-element, offset: 2135, content: '', id: KR3ea016_jc_004-d6.d2p44_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p44}}
   - {type: xml-element, offset: 2135, content: '', id: KR3ea016_jc_004-d6.d2p46, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p46}}
   - {type: 'tls:seg', offset: 2135, content: '', id: KR3ea016_jc_004-d6.d2.p46s1}
-  - {type: substitution, offset: 2199, original: 勁, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3912}}
   - {type: xml-element, offset: 2333, content: '', id: KR3ea016_jc_004-d6.d2p46_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p46}}
   - {type: xml-element, offset: 2333, content: '', id: KR3ea016_jc_004-d6.d2p48, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p48}}
   - {type: 'tls:seg', offset: 2333, content: '', id: KR3ea016_jc_004-d6.d2.p48s1}
@@ -126,7 +122,6 @@ markers:
   - {type: xml-element, offset: 3917, content: '', id: KR3ea016_jc_004-d6.d2p78_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p78}}
   - {type: xml-element, offset: 3917, content: '', id: KR3ea016_jc_004-d6.d2p80, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p80}}
   - {type: 'tls:seg', offset: 3917, content: '', id: KR3ea016_jc_004-d6.d2.p80s1}
-  - {type: substitution, offset: 4100, original: 慄, replacement: 栗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0895}}
   - {type: xml-element, offset: 4144, content: '', id: KR3ea016_jc_004-d6.d2p80_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p80}}
   - {type: xml-element, offset: 4144, content: '', id: KR3ea016_jc_004-d6.d2p82, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p82}}
   - {type: 'tls:seg', offset: 4144, content: '', id: KR3ea016_jc_004-d6.d2.p82s1}
@@ -151,7 +146,6 @@ markers:
   - {type: xml-element, offset: 4980, content: '', id: KR3ea016_jc_004-d6.d2p94_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p94}}
   - {type: xml-element, offset: 4980, content: '', id: KR3ea016_jc_004-d6.d2p96, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p96}}
   - {type: 'tls:seg', offset: 4980, content: '', id: KR3ea016_jc_004-d6.d2.p96s1}
-  - {type: substitution, offset: 5057, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: xml-element, offset: 5059, content: '', id: KR3ea016_jc_004-d6.d2p96_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p96}}
   - {type: xml-element, offset: 5059, content: '', id: KR3ea016_jc_004-d6.d2p98, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p98}}
   - {type: 'tls:seg', offset: 5059, content: '', id: KR3ea016_jc_004-d6.d2.p98s1}
@@ -172,4 +166,4 @@ markers:
   - {type: 'tls:seg', offset: 5518, content: '', id: KR3ea016_jc_004-d6.d2.p108s1}
   - {type: xml-element, offset: 5699, content: '', id: KR3ea016_jc_004-d6.d2p108_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_004-d6.d2p108}}
   back: []
-hash: sha256:d4236722596902bdc9197e2735ebb49e4a3128f96ef2d0582b002de3ab520c19
+hash: sha256:18ad77c196c8b5e49a682402bd3c78d263031d6dc9b934ccdbf5901ebc1be373
