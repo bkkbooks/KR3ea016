@@ -5,6 +5,8 @@ markers:
   body:
   - {type: xml-element, offset: 8, content: '', id: KR3ea016_jc_001-d3.d2p2, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_001-d3.d2p2}}
   - {type: 'tls:seg', offset: 8, content: '', id: KR3ea016_jc_001-d3.d2.p2s1}
+  - {type: substitution, offset: 520, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20835}}
+  - {type: substitution, offset: 1315, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: xml-element, offset: 1318, content: '', id: KR3ea016_jc_001-d3.d2p2_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_001-d3.d2p2}}
   - {type: xml-element, offset: 1324, content: '', id: KR3ea016_jc_001-d3.d3p2, name: p, role: open, attrs: {'xml:id': KR3ea016_jc_001-d3.d3p2}}
   - {type: 'tls:seg', offset: 1324, content: '', id: KR3ea016_jc_001-d3.d3.p2s1}
@@ -38,6 +40,7 @@ markers:
   - {type: punctuation, offset: 2148, content: ）, id: KR3ea016_jc_001-bkkpn10}
   - {type: 'tls:seg-end', offset: 2148, content: '', id: KR3ea016_jc_001-d3.d3.p2s10_end, seg_type: comm}
   - {type: 'tls:seg', offset: 2148, content: '', id: KR3ea016_jc_001-d3.d3.p2s11}
+  - {type: substitution, offset: 2324, original: 谿, replacement: 溪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17643}}
   - {type: 'tls:seg-start', offset: 2325, content: '', id: KR3ea016_jc_001-d3.d3.p2s12, seg_type: comm, member_ids: [KR3ea016_jc_001-d3.d3.p2s12]}
   - {type: 'tls:seg', offset: 2325, content: '', id: KR3ea016_jc_001-d3.d3.p2s12}
   - {type: punctuation, offset: 2325, content: （, id: KR3ea016_jc_001-bkkpn11}
@@ -46,4 +49,4 @@ markers:
   - {type: 'tls:seg', offset: 2345, content: '', id: KR3ea016_jc_001-d3.d3.p2s13}
   - {type: xml-element, offset: 2710, content: '', id: KR3ea016_jc_001-d3.d3p2_end, name: p, role: close, attrs: {'xml:id': KR3ea016_jc_001-d3.d3p2}}
   back: []
-hash: sha256:28437bc1e7cfd0070a185221d10f58c21993dd4675bd98da8152a6a1f6129d05
+hash: sha256:0e05e92209c1aa086506e2b9672644b331bdec5b8c4237838fca4033e4950a7d
