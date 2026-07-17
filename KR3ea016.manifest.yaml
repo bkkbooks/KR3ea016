@@ -53,7 +53,7 @@ assets:
   - {seq: 14, role: markers, filename: assets/KR3ea016_014.markers.yaml, hash: 'sha256:047e0a8f4a8715eb2d97c9b22371a0ad8b2ca46fdfe940762ca4001c8291c0d7'}
   - {seq: 15, role: markers, filename: assets/KR3ea016_015.markers.yaml, hash: 'sha256:80ac0e0ea3c2e400efc1344846c9163ff0f9c3f66cb58673ef5acb09d66fcfc9'}
   - {seq: 16, role: markers, filename: assets/KR3ea016_016.markers.yaml, hash: 'sha256:ad6dcdbb2e3700a28afd3b8ad735ad294227b5277e62451e0c06819761ce2a08'}
-  - {seq: 17, role: markers, filename: assets/KR3ea016_017.markers.yaml, hash: 'sha256:e66c1e18233c083cf179ebb00daa97b5a2413589a27abd1765c383747d899c42'}
+  - {seq: 17, role: markers, filename: assets/KR3ea016_017.markers.yaml, hash: 'sha256:bc8447d0fabb39932e4ad12bea4bd2116c0753a85bb87bd88ed6425bd4467592'}
 table_of_contents:
 - ref:
     seq: 0
@@ -505,7 +505,7 @@ table_of_contents:
   label: 六元還周紀篇
   type: section
   level: 2
-hash: sha256:d12ff2651224809a6c9689fe48753c68a716b27a5f5e816092a71db7263ec325
+hash: sha256:0b4fb68169136773c539e4b1429061386acd72cf5bdcf3b299d0af56ba15d7f3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

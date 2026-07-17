@@ -53,7 +53,7 @@ assets:
   - {seq: 14, role: markers, filename: assets/KR3ea016_014-jc.markers.yaml, hash: 'sha256:3f5a192c457e3662ddbbf3565416160b9eef78d0cd4b10244c39ce3cbe73b768'}
   - {seq: 15, role: markers, filename: assets/KR3ea016_015-jc.markers.yaml, hash: 'sha256:657224d488b556cabadadf241fec52c609746254200753501a103f6b2dd093cc'}
   - {seq: 16, role: markers, filename: assets/KR3ea016_016-jc.markers.yaml, hash: 'sha256:71ba0077372aa6dd400d2ff6bf248a7518feae9959e91aa2e0a69deb8407590e'}
-  - {seq: 17, role: markers, filename: assets/KR3ea016_017-jc.markers.yaml, hash: 'sha256:cdef5ff40b2c4b01e1e2fa1fac90e6091675b3212120822615ea0a2511e4cda4'}
+  - {seq: 17, role: markers, filename: assets/KR3ea016_017-jc.markers.yaml, hash: 'sha256:0e27700d0941a1ad3b5225cd57812d7c49a4cb438284a6e93195b466cf743d0b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -505,4 +505,4 @@ table_of_contents:
   label: 六元還周紀篇
   type: section
   level: 2
-hash: sha256:3a34ed1fb168932cd362d07fc2004e3a6a95e4a43e724cab991f1906697a2b92
+hash: sha256:0ff92151e88daf73b8ee01f2d1758e7c44762d8e3134f0c0acbbd8e35c6ab6e7
