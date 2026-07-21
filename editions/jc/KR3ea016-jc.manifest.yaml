@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ea016_000-jc.yaml, hash: 'sha256:c3ea83adff6d3f4365bcb3a1bb2cb6fbe2a6ef088d3ce6eceb9a6c940bf6b83c'}
+  - {seq: 0, filename: KR3ea016_000-jc.yaml, hash: 'sha256:539e84a395de87dfff56b398818df27cbb622300d2182c1e6ba762c56a188e7f'}
   - {seq: 1, filename: KR3ea016_001-jc.yaml, hash: 'sha256:6fb32f965e0fe60624ffdae4b3a47b7fb50a9e899897eb2de384ca6cce6a18b9'}
   - {seq: 2, filename: KR3ea016_002-jc.yaml, hash: 'sha256:579b027589d70eee0fa445d205fa50041663cc14fa41ca5cdcc46f12f22a5abb'}
   - {seq: 3, filename: KR3ea016_003-jc.yaml, hash: 'sha256:44274cc70e4a208cfd01138019581c2e0cda68d651c475913fda5c5d5e5d79b6'}
@@ -36,7 +36,7 @@ assets:
   - {seq: 16, filename: KR3ea016_016-jc.yaml, hash: 'sha256:971406ec453d03dbaae0980b812b3fa6b953a37b0056d164568a2b92a838e776'}
   - {seq: 17, filename: KR3ea016_017-jc.yaml, hash: 'sha256:982e14844c512c0ce7f70fe20c4fdfa68ffec3b57c3239af8d0f4e12443ca5ca'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea016_000-jc.markers.yaml, hash: 'sha256:22441b397c3d502b97f47bb9f0024eac41f0cc50294297483a8c71e4c636b473'}
+  - {seq: 0, role: markers, filename: assets/KR3ea016_000-jc.markers.yaml, hash: 'sha256:025856707ce5ac26b56ad69689ef14f8572d407bdc09fc7231cbcc6122717857'}
   - {seq: 1, role: markers, filename: assets/KR3ea016_001-jc.markers.yaml, hash: 'sha256:f36a7bdd9c6c27efcc335abc2d165036184e78dab87f5592ea46b26854e17851'}
   - {seq: 2, role: markers, filename: assets/KR3ea016_002-jc.markers.yaml, hash: 'sha256:9a6ccb9444c51163652151fe1977f43f899c6f34cfd9f5ab2d54603f34fd9694'}
   - {seq: 3, role: markers, filename: assets/KR3ea016_003-jc.markers.yaml, hash: 'sha256:38ee44f14a776d7228ed4f0a6e9f1e0cd8c8a9446c913535dbce2eb250fc585d'}
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea016_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 458
   label: 序
@@ -505,4 +505,4 @@ table_of_contents:
   label: 六元還周紀篇
   type: section
   level: 2
-hash: sha256:0ff92151e88daf73b8ee01f2d1758e7c44762d8e3134f0c0acbbd8e35c6ab6e7
+hash: sha256:7a82259e71a0b2084fa6dff720917e0842d103fea919d4be9398bf9f025c3aa2
